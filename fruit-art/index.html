@@ -1,0 +1,59 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<title>Fruit Art</title>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<link href="style.css" rel="stylesheet" type="text/css" />
+<link rel="stylesheet" type="text/css" href="stylesheet/styles.css" />
+<script language="javascript" type="text/javascript" src="script/mootools-1.2.1-core.js"></script>
+<script language="javascript" type="text/javascript" src="script/mootools-1.2-more.js"></script>
+<script language="javascript" type="text/javascript" src="script/slideitmoo-1.1.js"></script>
+<script language="javascript" type="text/javascript">
+window.addEvents({
+    'domready': function () { /* thumbnails example , div containers */
+        new SlideItMoo({
+            overallContainer: 'SlideItMoo_outer',
+            elementScrolled: 'SlideItMoo_inner',
+            thumbsContainer: 'SlideItMoo_items',
+            itemsVisible: 5,
+            elemsSlide: 2,
+            duration: 150,
+            itemsSelector: '.SlideItMoo_element',
+            itemWidth: 158,
+            showControls: 1
+        });
+    },
+
+});
+</script>
+<script language="javascript" type="text/javascript">
+function clearText(field) {
+    if (field.defaultValue == field.value) field.value = '';
+    else if (field.value == '') field.value = field.defaultValue;
+}
+</script>
+</head>
+<body><div style="text-align:center; padding:10px; background:#f8f9fa; font-size:12px; border-bottom:1px solid #ddd;">Contact <a href="https://anunziointernational.com/software/all-web-applications-by-anunzio.html" target="_blank">Anunzio International</a> for website development +971585515742 / +971545822608</div>
+<div id="site_title_bar_wrapper_outter">
+  <div id="site_title_bar_wrapper_inner">
+    <div id="site_title_bar">
+      <div id="banner_left">
+        <div id="site_title">
+          <h1><a href="#">FRUIT <span>ART</span> <span class="tagline">free css template</span> </a></h1>
+        </div>
+        <div id="menu">
+          <ul>
+            <li><a href="#" class="current"><span></span>Home</a></li>
+            <li><a href="#"><span></span>CSS Templates</a></li>
+            <li><a href="#"><span></span>Flash Stuffs</a></li>
+            <li><a href="#"><span></span>Web Gallery</a></li>
+            <li><a href="#"><span></span>Contact Us</a></li>
+<!-- Developed by Anunzio International -->
+          </ul>
+        </div>
+        
+  <div class="cleaner"></div>
+</div>
+<!-- end of footer wrapper -->
+<div style="text-align:center; padding:10px; font-size:12px;">Developed by <a href="https://anunziointernational.com/software/all-web-applications-by-anunzio.html" target="_blank">Anunzio International</a></div></body>
+</html>
